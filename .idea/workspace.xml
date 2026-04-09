@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ab5e5f54-f1cb-4ace-a656-76996e65d79f" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/microservices/greeting-service/src/main/java/br/edu/atitus/greetingservice/model/Person.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/microservices/greeting-service/src/main/java/br/edu/atitus/greetingservice/service/GreetingService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/microservices/greeting-service/src/main/resources/application-en.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/microservices/greeting-service/src/main/resources/application-es.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula01/Apresentacao_Aula01.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula01/demo/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula01/demo/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula01/demo/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula01/demo/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula01/demo/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula01/demo/src/main/java/com/example/demo/DemoApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula01/demo/src/main/java/com/example/demo/controllers/ProductController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula01/demo/src/main/java/com/example/demo/entities/Product.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula01/demo/src/main/java/com/example/demo/repositories/ProductRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula01/demo/src/main/java/com/example/demo/services/ProductService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula01/demo/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula02/codes/CompositionFunctions.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula02/codes/Entregavel/EntregavelLista.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula02/codes/FatorialExamples.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula02/codes/FatorialExamples.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula02/codes/FatorialExamples.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula02/codes/FunctionalInterfacesExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula02/codes/ImpureFunctionExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula02/codes/LambdaFunction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula02/codes/LambdaFunctions.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula02/codes/LambdaFunctions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula02/codes/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula02/codes/MultithreadSimples.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula02/codes/PureFunctionExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula02/codes/TriFunction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula02/codes/TriFunction2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula02/codes/ValidaParComFilter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula02/codes/ValidaParComFor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula03/codes/ChainingMethodStream.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula03/codes/ChainingMethodWithPersons.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula03/codes/LogAspect.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula03/codes/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula03/codes/Names.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula03/codes/Person.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula03/codes/PersonWithChainingMethod.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula03/codes/StreamParallelChainingMethod.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula03/codes/StreamPipelineExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula03/codes/family.pl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula03/codes/myfamily.pl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/Classe.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/DIP/ExampleDIP.drawio" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/DIP/NoViolation/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/DIP/NoViolation/MySQLPedidoRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/DIP/NoViolation/PedidoRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/DIP/NoViolation/PedidoService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/DIP/NoViolation/PostgreSQLPedidoRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/DIP/Violation/MySQLPedidoRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/DIP/Violation/PedidoService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/ISP/NoViolation/Alimentavel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/ISP/NoViolation/Programador.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/ISP/NoViolation/Robo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/ISP/NoViolation/Trabalhavel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/ISP/Violation/Programador.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/ISP/Violation/Robo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/ISP/Violation/Trabalhador.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/Interface.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/Interface2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/LSP/NoViolation/Autenticavel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/LSP/NoViolation/ControleAcesso.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/LSP/NoViolation/Usuario.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/LSP/NoViolation/UsuarioConvidado.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/LSP/Violation/ControleAcesso.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/LSP/Violation/Usuario.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/LSP/Violation/UsuarioConvidado.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/OCP/NoViolation/CalculadoraDesconto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/OCP/NoViolation/Desconto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/OCP/NoViolation/DescontoComum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/OCP/NoViolation/DescontoVIP.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/OCP/Violation/CalculadoraDesconto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/SRP/NoViolation/RelatorioRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/SRP/NoViolation/RelatorioService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/SRP/Violation/RelatorioService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/SRP/Violation/RelatorioServiceV2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/entregavel/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula04/Codes/entregavel/MainArrayList.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula05/entregavel/ISP.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula05/entregavel/ISPCorrigido.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula05/entregavel/LSP.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula05/entregavel/LSPCorrigido.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Aula05/entregavel/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/greeting-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/greeting-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/greeting-service/src/main/java/br/edu/atitus/greetingservice/GreetingServiceApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/greeting-service/src/main/java/br/edu/atitus/greetingservice/GreetingServiceApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/greeting-service/src/main/java/br/edu/atitus/greetingservice/configs/GreetingConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/greeting-service/src/main/java/br/edu/atitus/greetingservice/controllers/GreetingController.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/greeting-service/src/main/java/br/edu/atitus/greetingservice/controllers/GreetingController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/greeting-service/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/greeting-service/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/microservices/greeting-service/src/test/java/br/edu/atitus/greetingservice/GreetingServiceApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/microservices/greeting-service/src/test/java/br/edu/atitus/greetingservice/GreetingServiceApplicationTests.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="3C8lCmX3NXQJQy7ls08eVCQF2W9" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.GreetingServiceApplication.executor": "Run",
+    "JUnit.GreetingServiceApplicationTests.executor": "Run",
+    "Maven.greeting-service [install].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/gusta/Desktop/CC/3 Semestre/ParadLingProg_202601",
+    "settings.editor.selected.configurable": "preferences.lookFeel"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\gusta\Desktop\CC\3 Semestre\ParadLingProg_202601\microservices\greeting-service\src\main\java\br\edu\atitus\greetingservice\service" />
+    </key>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ab5e5f54-f1cb-4ace-a656-76996e65d79f" name="Changes" comment="" />
+      <created>1775774952932</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1775774952932</updated>
+    </task>
+    <servers />
+  </component>
+</project>

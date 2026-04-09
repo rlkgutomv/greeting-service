@@ -1,35 +1,31 @@
 package br.edu.atitus.greetingservice.controllers;
 
-import br.edu.atitus.greetingservice.configs.GreetingConfig;
-import org.springframework.beans.factory.annotation.Value;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RequestParam;
-import org.springframework.web.bind.annotation.RestController;
+import br.edu.atitus.greetingservice.model.Person;
+import br.edu.atitus.greetingservice.service.GreetingService;
+import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/greeting")
 public class GreetingController {
 
-//    @Value("${greeting-service.greeting}")
-//    private String greeting;
-//
-//    @Value("${greeting-service.default-name}")
-//    private String defaultName;
+    private final GreetingService service;
 
-    private final GreetingConfig config;
-    //Injeção de dependência -
-    public GreetingController(GreetingConfig config) {
-        this.config = config;
+    public GreetingController(GreetingService service) {
+        this.service = service;
     }
 
-    @GetMapping({"", "/"})
-    public String getGreeting(
-            @RequestParam(required = false) String name) {
-        if (name == null || name.isEmpty()) {
-            name = config.getDefaultName();
-        }
-        String greetingReturn = String.format("%s %s!!!", config.getGreeting(), name);
-        return greetingReturn;
+    @GetMapping
+    public String greetDefault() {
+        return service.greet(null);
+    }
+
+    @GetMapping("/{name}")
+    public String greetByName(@PathVariable String name) {
+        return service.greet(name);
+    }
+
+    @PostMapping
+    public String greetPost(@RequestBody Person person) {
+        return service.greet(person.getName());
     }
 }
